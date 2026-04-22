@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fingerprint Studio</title>
+  <link rel="stylesheet" href="/static/css/style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-dot"></div>
+        <div>
+          <div class="brand-title">Fingerprint Studio</div>
+          <div class="brand-sub">Minimal • Glass • Precision</div>
+        </div>
+      </div>
+      <button class="primary-btn" id="analyzeBtn">Analyze</button>
+    </header>
+
+    <main class="content">
+      <section class="hero glass">
+        <h1>Match fingerprints with clarity.</h1>
+        <p>Drop 4 fingerprint images, keep it clean, get a precise comparison.</p>
+      </section>
+
+      <section class="grid">
+        <div class="card glass" data-slot="1">
+          <div class="card-header">
+            <span>Fingerprint 1</span>
+            <label class="link" for="file1">Upload</label>
+            <input type="file" id="file1" accept="image/*" hidden />
+          </div>
+          <div class="preview" id="preview1">
+            <span class="placeholder">No image</span>
+          </div>
+        </div>
+
+        <div class="card glass" data-slot="2">
+          <div class="card-header">
+            <span>Fingerprint 2</span>
+            <label class="link" for="file2">Upload</label>
+            <input type="file" id="file2" accept="image/*" hidden />
+          </div>
+          <div class="preview" id="preview2">
+            <span class="placeholder">No image</span>
+          </div>
+        </div>
+
+        <div class="card glass" data-slot="3">
+          <div class="card-header">
+            <span>Fingerprint 3</span>
+            <label class="link" for="file3">Upload</label>
+            <input type="file" id="file3" accept="image/*" hidden />
+          </div>
+          <div class="preview" id="preview3">
+            <span class="placeholder">No image</span>
+          </div>
+        </div>
+
+        <div class="card glass" data-slot="4">
+          <div class="card-header">
+            <span>Fingerprint 4</span>
+            <label class="link" for="file4">Upload</label>
+            <input type="file" id="file4" accept="image/*" hidden />
+          </div>
+          <div class="preview" id="preview4">
+            <span class="placeholder">No image</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="results glass" id="results">
+        <div class="results-header">
+          <h2>Results</h2>
+          <span class="status" id="status">Waiting for input</span>
+        </div>
+        <div class="results-body" id="resultsBody">
+          <p class="muted">Upload four fingerprints to begin.</p>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <div class="bg-glow"></div>
+  <div class="bg-grid"></div>
+
+  <script src="/static/js/app.js"></script>
+</body>
+</html>
